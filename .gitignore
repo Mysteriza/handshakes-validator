@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Handshake capture files (ignore everywhere)
+*.pcap
+*.pcapng
+*.cap
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
