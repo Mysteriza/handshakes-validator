@@ -19,11 +19,19 @@ This tool checks whether the **knock-knock (M1)** and the **who-is-there (M2)** 
 
 ---
 
-## How to use
+## Quick Start
 
 ```bash
+# 1. Create a virtual environment
+python -m venv .venv
+
+# 2. Activate venv (Windows: .venv\Scripts\activate | Mac/Linux: source .venv/bin/activate)
 .venv\Scripts\activate
+
+# 3. Install requirements
 pip install -r requirements.txt
+
+# 4. Run the app
 python main.py
 ```
 
